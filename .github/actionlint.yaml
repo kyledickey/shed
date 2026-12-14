@@ -1,6 +1,6 @@
 self-hosted-runner:
-  # Namespace runner profiles, see "Releases and updates" in docs/design.md.
+  # Novmbr runner profiles, see "Releases and updates" in docs/design.md.
   labels:
-    - namespace-profile-nvmbr-sm
-    - namespace-profile-nvmbr-md
-    - namespace-profile-nvmbr-lg
+    - novmbr-sm
+    - novmbr-md
+    - novmbr-lg

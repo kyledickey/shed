@@ -2495,12 +2495,11 @@ is stale) when `web/` changes; a build of both release binaries with the real
 dashboard, uploaded as an artifact, unless a pull request changes only
 Markdown and `docs/`; shellcheck, actionlint, and zizmor. On
 pull requests it comments the binary and dashboard sizes against the base.
-`ci-ok` fails if any job failed and is the check to require. Jobs run on Namespace runner profiles, and fork pull requests on GitHub's free
-runners: `namespace-profile-nvmbr-sm`
-(2 vCPU, 4 GB) for small jobs, `nvmbr-md` (4 vCPU, 8 GB) for Go tests,
-builds, the dashboard checks (oxlint's allocator needs more than 4 GB), and
-the notes agent, and `nvmbr-lg` (8 vCPU, 16 GB) for the
-integration tests. Dependabot
+`ci-ok` fails if any job failed and is the check to require. Novmbr runs small jobs on
+`novmbr-sm`, Go tests, builds, dashboard checks and the notes agent on
+`novmbr-md`, and integration tests on `novmbr-lg`. Fork pull requests and
+runs started or rerun by anyone other than @kyledickey use GitHub-hosted
+runners. Dependabot
 updates actions, Go modules, and dashboard packages weekly, waiting 7 days
 after a release, except `vite` and `vite-plus`, which `bunx vp migrate`
 updates together.
